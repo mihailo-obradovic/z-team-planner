@@ -20,4 +20,4 @@ overrides:
   editorconfig>minimatch: 11.0.8
   fontless>esbuild: 0.28.2
   js-beautify>glob: 14.0.6
-  readdir-glob>minimatch: 11.0.8
+  readdir-glob>minimatch: 11.0.10
